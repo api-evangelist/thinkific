@@ -1,4 +1,4 @@
-# Thinkific (thinkific)
+# Thinkific
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,66 +64,216 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Thinkific is an online course creation and delivery platform that enables creators and businesses to build, market, and sell courses, communities, and digital products. The Thinkific Admin REST API provides programmatic access to site data including courses, enrollments, users, products, orders, bundles, and groups. The Webhooks API (v2) delivers real-time event notifications for user actions, payment events, product changes, and lead captures. API access is available on the Grow plan and above, with higher rate limits available to Plus customers.
+Thinkific is an online course creation and delivery platform that enables creators and businesses to build, market, and sell courses, communities, and digital products. The Thinkific Admin REST API provides programmatic access to site data including courses, enrollments, users, products, orders, bundles, and groups. The Webhooks API (v2) delivers real-time event notifications for user actions, payment events, product changes, and lead captures. API access is available on the Grow plan and above, with higher rate limits available to Plus customers. Developers can authenticate via API key or OAuth to build public apps listed in the Thinkific App Store or private integrations.
 
-**APIs.json:** https://raw.githubusercontent.com/api-evangelist/thinkific/refs/heads/main/apis.yml
+**Areas:** Online Courses · E-Learning · LMS · Course Creation · Enrollment · User · Education · Digital Products · Webhook · Canada
 
-**Naftiko:** https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=thinkific-api-evangelist&utm_content=repo
+## Thinkific on APIs.io
 
-## Tags
+Everything profiled for Thinkific is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/thinkific/](https://apis.io/providers/thinkific/)** — or go straight to one of the APIs or properties below.
 
-- Online Courses
-- E-Learning
-- LMS
-- Course Creation
-- Enrollments
-- Users
-- Education
-- Digital Products
-- Webhooks
+### APIs (23)
 
-## APIs
+- [Thinkific Webhooks API](https://apis.io/apis/thinkific/webhooks-api/) — The Thinkific Webhooks API (v2) provides real-time event-driven notifications for site events including user creation, enrollment changes, order processing,…
+- [Thinkific Bundles API](https://apis.io/apis/thinkific/thinkific-bundles-api/) — Bundle operations
+- [Thinkific Categories API](https://apis.io/apis/thinkific/thinkific-categories-api/) — Categories operations
+- [Thinkific Category Memberships API](https://apis.io/apis/thinkific/thinkific-category-memberships-api/) — Category Memberships operations
+- [Thinkific Chapters API](https://apis.io/apis/thinkific/thinkific-chapters-api/) — Chapters operations
+- [Thinkific Contents API](https://apis.io/apis/thinkific/thinkific-contents-api/) — Contents operations
+- [Thinkific Coupons API](https://apis.io/apis/thinkific/thinkific-coupons-api/) — Coupons operations
+- [Thinkific Course Reviews API](https://apis.io/apis/thinkific/thinkific-course-reviews-api/) — Course Reviews operations
+- [Thinkific Courses API](https://apis.io/apis/thinkific/thinkific-courses-api/) — Courses operations
+- [Thinkific Custom Profile Field Definitions API](https://apis.io/apis/thinkific/thinkific-custom-profile-field-definitions-api/) — Custom Profile Field Definitions
+- [Thinkific Enrollments API](https://apis.io/apis/thinkific/thinkific-enrollments-api/) — Enrollments operations
+- [Thinkific Events API](https://apis.io/apis/thinkific/thinkific-events-api/) — Events operations
+- [Thinkific External Orders API](https://apis.io/apis/thinkific/thinkific-external-orders-api/) — Please note that any External Orders created through the API do not appear on the orders report or dashboard in your Thinkific site. Using the External…
+- [Thinkific Group Analysts API](https://apis.io/apis/thinkific/thinkific-group-analysts-api/) — Group Analyst operations
+- [Thinkific Group Users API](https://apis.io/apis/thinkific/thinkific-group-users-api/) — Group Users operations
+- [Thinkific Groups API](https://apis.io/apis/thinkific/thinkific-groups-api/) — Groups operations
+- [Thinkific Instructors API](https://apis.io/apis/thinkific/thinkific-instructors-api/) — Instructors operations
+- [Thinkific Orders API](https://apis.io/apis/thinkific/thinkific-orders-api/) — Orders operations
+- [Thinkific Product Publish Request API](https://apis.io/apis/thinkific/thinkific-product-publish-request-api/) — Product Publish Request operations
+- [Thinkific Products API](https://apis.io/apis/thinkific/thinkific-products-api/) — Products operations
+- [Thinkific Promotions API](https://apis.io/apis/thinkific/thinkific-promotions-api/) — Promotions operations
+- [Thinkific Site Scripts API](https://apis.io/apis/thinkific/thinkific-site-scripts-api/) — Site Scripts operations [Scope Required](https://developers.thinkific.com/building-apps/site-scripts/#oauth-scope)
+- [Thinkific Users API](https://apis.io/apis/thinkific/thinkific-users-api/) — Users operations
 
-### Thinkific Admin REST API
+### Published properties
 
-The Thinkific Admin REST API exposes endpoints for managing courses, enrollments, users, products, orders, bundles, groups, and site data. Authentication is via API key or OAuth. The base URL is `https://api.thinkific.com/api/public/v1`.
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-- **Documentation:** https://developers.thinkific.com/api/api-documentation
-- **Base URL:** https://api.thinkific.com/api/public/v1
+#### MCP servers (1)
 
-### Thinkific Webhooks API
+Model Context Protocol servers that expose the API to agents.
 
-The Thinkific Webhooks API (v2) provides real-time event-driven notifications for site events including user creation, enrollment changes, order processing, product updates, lead captures, payment events, and user deletions. Webhooks can be created programmatically using an API key.
+- [thinkific](https://apis.io/servers/thinkific/thinkific/)
 
-- **Documentation:** https://developers.thinkific.com/api/webhooks-api/
-- **Base URL:** https://api.thinkific.com/api/v2
+#### Agentic access (1)
 
-## Plans / Rate Limits / FinOps
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Plans:** [plans/thinkific-plans-pricing.yml](plans/thinkific-plans-pricing.yml) — Four tiers: Start ($99/mo), Grow ($199/mo, API access), Expand ($499/mo), and Plus (custom enterprise). API and webhook access requires the Grow plan or above.
-- **Rate Limits:** [rate-limits/thinkific-rate-limits.yml](rate-limits/thinkific-rate-limits.yml) — 120 requests/minute, 10 concurrent in-flight requests. HTTP 429 on limit exceeded with RateLimit-Reset header. Higher limits for Plus customers.
-- **FinOps:** [finops/thinkific-finops.yml](finops/thinkific-finops.yml) — Subscription model with annual discounts of 25-33%. Optional up-to-5% per-transaction surcharge when using external Stripe instead of Thinkific Payments.
+- [Thinkific Agentic Access](https://apis.io/agentic-access/thinkific/thinkific-agentic-access/)
 
-## Timestamps
+#### JSON Schema (8)
 
-- **Created:** 2026-06-12
-- **Modified:** 2026-06-12
+The data models the API reads and writes.
 
-## Common Properties
+- [BundleResponse](https://apis.io/schemas/thinkific/thinkific-bundle/)
+- [CouponResponse](https://apis.io/schemas/thinkific/thinkific-coupon/)
+- [CourseResponse](https://apis.io/schemas/thinkific/thinkific-course/)
+- [EnrollmentResponse](https://apis.io/schemas/thinkific/thinkific-enrollment/)
+- [GroupResponse](https://apis.io/schemas/thinkific/thinkific-group/)
+- [InstructorResponse](https://apis.io/schemas/thinkific/thinkific-instructor/)
+- [OrderResponse](https://apis.io/schemas/thinkific/thinkific-order/)
+- [UserResponse](https://apis.io/schemas/thinkific/thinkific-user/)
 
-| Type | URL |
-|------|-----|
-| Website | https://www.thinkific.com |
-| Documentation | https://developers.thinkific.com/api/api-documentation |
-| Getting Started | https://support.thinkific.dev/hc/en-us/articles/4422684433815-Getting-Started-with-Thinkific |
-| GitHub Organization | https://github.com/thinkific |
-| LinkedIn | https://www.linkedin.com/company/thinkific/ |
-| Blog | https://www.thinkific.com/blog/ |
-| Changelog | https://developers.thinkific.com/changelog |
-| Pricing | https://www.thinkific.com/pricing/ |
-| Status Page | https://status.thinkific.com/ |
-| X (Twitter) | https://x.com/thinkific |
+#### JSON-LD (1)
 
-## Maintainers
+Linked-data contexts for the provider's vocabulary.
 
-**Kin Lane** — kin@apievangelist.com
+- [Thinkific Context](https://apis.io/jsonld/thinkific/thinkific-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Thinkific API Vocabulary](https://apis.io/vocabularies/thinkific/thinkific-vocabulary/)
+
+#### Examples (4)
+
+Example requests and responses.
+
+- [Thinkific Course Example](https://apis.io/examples/thinkific/thinkific-course-example/)
+- [Thinkific Enrollment Example](https://apis.io/examples/thinkific/thinkific-enrollment-example/)
+- [Thinkific Instructor Example](https://apis.io/examples/thinkific/thinkific-instructor-example/)
+- [Thinkific User Example](https://apis.io/examples/thinkific/thinkific-user-example/)
+
+#### Collections (45)
+
+Postman and Open Collection request collections.
+
+- [Thinkific Admin Bundles API](https://apis.io/collections/thinkific/open-thinkific-bundles-api/)
+- [Thinkific Admin Bundles Categories API](https://apis.io/collections/thinkific/open-thinkific-categories-api/)
+- [Thinkific Admin Bundles Category Memberships API](https://apis.io/collections/thinkific/open-thinkific-category-memberships-api/)
+- [Thinkific Admin Bundles Chapters API](https://apis.io/collections/thinkific/open-thinkific-chapters-api/)
+- [Thinkific Admin Bundles Contents API](https://apis.io/collections/thinkific/open-thinkific-contents-api/)
+- [Thinkific Admin Bundles Coupons API](https://apis.io/collections/thinkific/open-thinkific-coupons-api/)
+- [Thinkific Admin Bundles Courses API](https://apis.io/collections/thinkific/open-thinkific-courses-api/)
+- [Thinkific Admin Bundles Custom Profile Field Definitions API](https://apis.io/collections/thinkific/open-thinkific-custom-profile-field-definitions-api/)
+- [Thinkific Admin Bundles Enrollments API](https://apis.io/collections/thinkific/open-thinkific-enrollments-api/)
+- [Thinkific Admin Bundles Events API](https://apis.io/collections/thinkific/open-thinkific-events-api/)
+- [Thinkific Admin Bundles External Orders API](https://apis.io/collections/thinkific/open-thinkific-external-orders-api/)
+- [Thinkific Admin Bundles Group Analysts API](https://apis.io/collections/thinkific/open-thinkific-group-analysts-api/)
+- [Thinkific Admin Bundles Group Users API](https://apis.io/collections/thinkific/open-thinkific-group-users-api/)
+- [Thinkific Admin Bundles Groups API](https://apis.io/collections/thinkific/open-thinkific-groups-api/)
+- [Thinkific Admin Bundles Instructors API](https://apis.io/collections/thinkific/open-thinkific-instructors-api/)
+- [Thinkific Admin Bundles Orders API](https://apis.io/collections/thinkific/open-thinkific-orders-api/)
+- [Thinkific Admin Bundles Product Publish Request API](https://apis.io/collections/thinkific/open-thinkific-product-publish-request-api/)
+- [Thinkific Admin Bundles Products API](https://apis.io/collections/thinkific/open-thinkific-products-api/)
+- [Thinkific Admin Bundles Promotions API](https://apis.io/collections/thinkific/open-thinkific-promotions-api/)
+- [Thinkific Admin Bundles Site Scripts API](https://apis.io/collections/thinkific/open-thinkific-site-scripts-api/)
+- [Thinkific Admin Bundles Users API](https://apis.io/collections/thinkific/open-thinkific-users-api/)
+- [Thinkific Admin Bundles Webhooks API](https://apis.io/collections/thinkific/open-thinkific-webhooks-api/)
+- [Thinkific Admin Bundles API](https://apis.io/collections/thinkific/postman-thinkific-bundles-api/)
+- [Thinkific Admin Bundles Categories API](https://apis.io/collections/thinkific/postman-thinkific-categories-api/)
+- [Thinkific Admin Bundles Category Memberships API](https://apis.io/collections/thinkific/postman-thinkific-category-memberships-api/)
+- …and 20 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Thinkific — jsonschema rules](https://apis.io/rules/thinkific/thinkific-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Thinkific Authentication](https://apis.io/security/thinkific/thinkific-authentication/)
+- [Thinkific Domain Security](https://apis.io/security/thinkific/thinkific-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Thinkific Plans Pricing](https://apis.io/plans/thinkific/thinkific-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Thinkific Rate Limits](https://apis.io/rate-limits/thinkific/thinkific-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Thinkific Finops](https://apis.io/finops/thinkific/thinkific-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.thinkific.com)
+- [Documentation](https://developers.thinkific.com/api/api-documentation)
+- [Getting started](https://support.thinkific.dev/hc/en-us/articles/4422684433815-Getting-Started-with-Thinkific)
+- [Pricing](https://www.thinkific.com/pricing/)
+- [Changelog](https://developers.thinkific.com/changelog)
+- [Blog](https://www.thinkific.com/blog/)
+- [GitHub](https://github.com/thinkific)
+- [Status](https://status.thinkific.com/)
+
+## API Evangelist rating
+
+**Kin Score 43.2** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 68.3 |
+| Contract quality | 60.7 |
+| Contract governance | 23.5 |
+| Operational transparency | 42.1 |
+| Developer ergonomics | 36.9 |
+| Access clarity | 18.4 |
+
+**Agent readiness 53.2** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | — |
+
+**Regulatory alignment 16.7** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thinkific/](https://apis.io/providers/thinkific/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Thinkific: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/thinkific/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

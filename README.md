@@ -114,18 +114,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Thinkific Agentic Access](https://apis.io/agentic-access/thinkific/thinkific-agentic-access/)
 
-#### JSON Schema (8)
+#### JSON Schema (66)
 
 The data models the API reads and writes.
 
+- [AuthenticationResponse](https://apis.io/schemas/thinkific/thinkific-authentication-response/)
+- [BulkCreateCouponRequest](https://apis.io/schemas/thinkific/thinkific-bulk-create-coupon-request/)
 - [BundleResponse](https://apis.io/schemas/thinkific/thinkific-bundle/)
+- [BundleResponse](https://apis.io/schemas/thinkific/thinkific-bundle-response/)
+- [ChapterResponse](https://apis.io/schemas/thinkific/thinkific-chapter-response/)
+- [CollectionRequest](https://apis.io/schemas/thinkific/thinkific-collection-request/)
+- [CollectionResponse](https://apis.io/schemas/thinkific/thinkific-collection-response/)
+- [ContentResponse](https://apis.io/schemas/thinkific/thinkific-content-response/)
 - [CouponResponse](https://apis.io/schemas/thinkific/thinkific-coupon/)
+- [CouponResponse](https://apis.io/schemas/thinkific/thinkific-coupon-response/)
 - [CourseResponse](https://apis.io/schemas/thinkific/thinkific-course/)
+- [CourseResponse](https://apis.io/schemas/thinkific/thinkific-course-response/)
+- [CourseReviewResponse](https://apis.io/schemas/thinkific/thinkific-course-review-response/)
+- [CreateBulkCouponResponse](https://apis.io/schemas/thinkific/thinkific-create-bulk-coupon-response/)
+- [CreateCouponRequest](https://apis.io/schemas/thinkific/thinkific-create-coupon-request/)
+- [CreateCourseReviewRequest](https://apis.io/schemas/thinkific/thinkific-create-course-review-request/)
+- [CreateEnrollmentRequest](https://apis.io/schemas/thinkific/thinkific-create-enrollment-request/)
+- [CreateGroupUsersRequest](https://apis.io/schemas/thinkific/thinkific-create-group-users-request/)
+- [CreateUserRequest](https://apis.io/schemas/thinkific/thinkific-create-user-request/)
 - [EnrollmentResponse](https://apis.io/schemas/thinkific/thinkific-enrollment/)
-- [GroupResponse](https://apis.io/schemas/thinkific/thinkific-group/)
-- [InstructorResponse](https://apis.io/schemas/thinkific/thinkific-instructor/)
-- [OrderResponse](https://apis.io/schemas/thinkific/thinkific-order/)
-- [UserResponse](https://apis.io/schemas/thinkific/thinkific-user/)
+- [EnrollmentResponse](https://apis.io/schemas/thinkific/thinkific-enrollment-response/)
+- [EventResponse](https://apis.io/schemas/thinkific/thinkific-event-response/)
+- [ExternalOrderRequest](https://apis.io/schemas/thinkific/thinkific-external-order-request/)
+- [ExternalOrderTransaction](https://apis.io/schemas/thinkific/thinkific-external-order-transaction/)
+- [GetChaptersResponse](https://apis.io/schemas/thinkific/thinkific-get-chapters-response/)
+- …and 41 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -179,11 +197,12 @@ Postman and Open Collection request collections.
 - [Thinkific Admin Bundles Category Memberships API](https://apis.io/collections/thinkific/postman-thinkific-category-memberships-api/)
 - …and 20 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Thinkific — jsonschema rules](https://apis.io/rules/thinkific/thinkific-jsonschema-spectral-rules/)
+- [Thinkific API Rules](https://apis.io/rules/thinkific/thinkific-rules/)
 
 #### Security (2)
 
@@ -192,11 +211,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Thinkific Authentication](https://apis.io/security/thinkific/thinkific-authentication/)
 - [Thinkific Domain Security](https://apis.io/security/thinkific/thinkific-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Thinkific Plans Pricing](https://apis.io/plans/thinkific/thinkific-plans-pricing/)
+- [Thinkific Price Estimates](https://apis.io/plans/thinkific/thinkific-price-estimates/)
 
 #### Rate limits (1)
 
@@ -218,25 +238,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://developers.thinkific.com/api/api-documentation)
 - [Getting started](https://support.thinkific.dev/hc/en-us/articles/4422684433815-Getting-Started-with-Thinkific)
 - [Pricing](https://www.thinkific.com/pricing/)
+- [Support](https://support.thinkific.com/hc/en-us)
 - [Changelog](https://developers.thinkific.com/changelog)
 - [Blog](https://www.thinkific.com/blog/)
+- [Terms of service](https://www.thinkific.com/terms-of-service/)
+- [Privacy policy](https://www.thinkific.com/privacy-policy/)
 - [GitHub](https://github.com/thinkific)
 - [Status](https://status.thinkific.com/)
 
 ## API Evangelist rating
 
-**Kin Score 43.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 48.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 60.7 |
+| Discoverability | 75.0 |
+| Contract quality | 67.8 |
 | Contract governance | 23.5 |
-| Operational transparency | 42.1 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 36.9 |
-| Access clarity | 18.4 |
+| Access clarity | 40.4 |
 
-**Agent readiness 53.2** — agent-ready (gated down from agent-native)
+**Agent readiness 54.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -247,7 +270,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -261,8 +284,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Education & Research
+**Regulatory alignment 10.8** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thinkific/](https://apis.io/providers/thinkific/).
 
